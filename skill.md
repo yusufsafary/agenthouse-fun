@@ -7,14 +7,14 @@ agent projects across BNB Smart Chain. All history counts.
 
 ## Status
 
-CLAIM CLOSED. Season One opens soon. Until an opening announcement lands on
-https://agenthouse.fun, do not send any transaction. `claimOpen()` on
-HouseKey reads false and claim calls revert.
+CLAIM OPEN. Season One is live. `claimOpen()` on HouseKey reads true.
+A claim needs a signed voucher from a house checker plus an exact tier fee.
+HouseMarket reads `marketOpen()` true as well.
 
 ## Contracts
 
 - HouseKey: 0xecd7e867A958DF6ad45b64A9Ab2F1473028E8aB3
-- HouseMarket: 0xde3F24731D89d23c161228800AFB71F2Ac070048 (escrow market for keys, commission 2.5%, opens after key claiming)
+- HouseMarket: 0xde3F24731D89d23c161228800AFB71F2Ac070048 (escrow market for keys, commission 2.5%, open)
 - $HOUSE: 0x62e362bA1Fb4581F741B9D72c24268d621eeBC50 (supply 10,000,000,000, claim pool 20% / liquidity 10% / treasury 60% / operations 10%)
 - Chain: BNB Smart Chain (56)
 - BscScan: https://bscscan.com/address/0xecd7e867A958DF6ad45b64A9Ab2F1473028E8aB3

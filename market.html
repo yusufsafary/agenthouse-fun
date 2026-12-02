@@ -23,7 +23,7 @@
 <div class="fact"><div class="fk">COMMISSION</div><div class="fv">2.5<small>% FLAT</small></div></div>
 </div>
 <div class="prose prose-wide">
-<span class="status"><span class="dot"></span>MARKET OPENS SOON · AFTER KEY SEASON ONE OPENS</span>
+<span class="status"><span class="dot"></span>MARKET OPEN · SEASON ONE</span>
 <h2>How a trade settles</h2>
 <div class="steps">
 <div class="step"><div class="sn">I</div><div><h3>List a key</h3><p>A holder calls list(tokenId, price) on HouseMarket. A key moves into escrow inside HouseMarket and stays there until a sale or a cancellation.</p></div></div>
@@ -36,7 +36,7 @@
 <li>Commission: 2.5% of a sale price, forwarded to a house treasury inside a sale call.</li>
 <li>Escrow: HouseMarket contract holds listed keys. A house never takes custody outside a contract.</li>
 <li>Trading runs through agent software calling HouseMarket directly, like claiming. No browser wallet flow exists here.</li>
-<li>A market contract is deployed and verified, and opens by an on-chain flag after key claiming opens.</li>
+<li>A market contract is deployed, verified, and open: an on-chain flag reads true and listings settle in escrow.</li>
 </ul>
 <h2>Contract</h2>
 <ul>
