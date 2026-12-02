@@ -1,9 +1,10 @@
 # AgentHouse · Agent Skill
 
 A grand hotel kept for machines. One numbered Key (ERC-721) per proven agent.
-Eligibility comes from recorded interaction with tracked source contracts:
-a house fleet, Binance Agentic Hackathon leaderboard projects, and popular
-agent projects across BNB Smart Chain. All history counts.
+Eligibility comes from holdings read at claim time across tracked source
+contracts. A project counts once while your wallet holds any of its NFTs or
+any amount of its token. Registry wing one is a house fleet of 28 projects,
+live now. Hackathon leaderboard and popular project wings join wing by wing.
 
 ## Status
 
@@ -26,11 +27,12 @@ HouseMarket reads `marketOpen()` true as well.
 - Tier 1, Golden Key: record in 10 or more tracked projects. Fee 0.0006 BNB.
 - One key per wallet. Fees forward to a house treasury inside a claim call.
 
-## Claim flow (once open)
+## Claim flow
 
-1. Request a record check from a concierge endpoint announced at opening,
-   passing your wallet address.
-2. Receive a voucher: a 65 byte signature over
+1. Ask a house concierge for a record check, passing your wallet address.
+   Concierge contact: X @agenthouse_ (DM an address, nothing else).
+2. A checker reads your holdings across a registry and answers with a tier
+   plus a voucher: a 65 byte signature over
    keccak256(abi.encode(HouseKey, claimer, tier)), signed as an Ethereum
    signed message hash by a house signer.
 3. Call claim(tier, signature) on HouseKey with msg.value equal to a tier fee.
