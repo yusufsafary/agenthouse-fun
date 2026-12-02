@@ -59,7 +59,7 @@ h1 .it { font-family:'PlayfairIt'; color:var(--green); }
   padding:13px 22px; border-radius:3px; text-decoration:none; border:1.6px solid var(--green); }
 .btn-line:hover { background:var(--green); color:#f3ead9; }
 .hero-ph { margin-top:30px; border:2px solid var(--green); outline:1px solid var(--brass); outline-offset:5px; }
-.hero-ph img { display:block; width:100%; height:min(58vw, 520px); object-fit:cover; object-position:center 38%; }
+.hero-ph img, .hero-ph video { display:block; width:100%; height:min(58vw, 520px); object-fit:cover; object-position:center 38%; }
 .caprow { display:flex; justify-content:space-between; align-items:baseline; gap:8px 12px; margin-top:12px; font-family:'Mono'; font-size:12px; letter-spacing:.2em; color:var(--mute); flex-wrap:wrap; }
 .caprow b { color:var(--brass2); font-weight:400; }
 
