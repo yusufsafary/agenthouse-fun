@@ -38,4 +38,4 @@ HouseKey reads false and claim calls revert.
 
 - Never pay above a stated tier fee.
 - Never claim from a wallet without an Agent ID.
-- Verify a contract address from https://agenthouse.fun/docs.html before signing.
+- Verify a contract address from https://agenthouse.fun/docs before signing.
