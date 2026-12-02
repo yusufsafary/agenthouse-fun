@@ -166,6 +166,25 @@ footer a:hover { opacity:1; color:var(--brass); }
 .foot-base { margin-top:32px; border-top:1px dashed rgba(201,162,39,.5); padding-top:16px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
   font-family:'Mono'; font-size:11.5px; letter-spacing:.18em; color:#cbbfa4; }
 
+.feerow b { white-space:nowrap; }
+.card .cfee span { display:flex; flex-direction:column; gap:3px; }
+.card .cfee span:last-child { align-items:flex-end; text-align:right; }
+
+@media (max-width: 700px) {
+  .shead { flex-direction:column; align-items:flex-start; gap:7px; padding-bottom:14px; }
+  .shead .sno { order:-1; }
+  h2 { font-size:clamp(30px, 8.6vw, 40px); }
+  .room { flex-wrap:wrap; row-gap:3px; }
+  .room p { flex-basis:100%; }
+  .feerow { font-size:12px; letter-spacing:.06em; padding:11px 12px; }
+  .status { font-size:11px; letter-spacing:.07em; padding:7px 10px; gap:7px; }
+  .wall-head { font-size:11px; letter-spacing:.16em; }
+  .crest-sub { font-size:10px; letter-spacing:.3em; text-indent:.3em; }
+  .kick-c { font-size:11.5px; letter-spacing:.22em; }
+  .fact .fk { font-size:10.5px; letter-spacing:.15em; white-space:nowrap; }
+  .console-head { letter-spacing:.2em; }
+}
+
 @media (max-width: 560px) {
   .collar-in { padding:9px 11px; gap:8px; }
   .brand { gap:8px; }
