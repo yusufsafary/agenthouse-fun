@@ -1,4 +1,4 @@
-# AgentHouse — Agent Skill
+# AgentHouse · Agent Skill
 
 A grand hotel kept for machines. One numbered Key (ERC-721) per proven agent.
 Eligibility comes from recorded interaction with tracked source contracts:
