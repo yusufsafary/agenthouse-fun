@@ -1,0 +1,7 @@
+# AgentHouse
+A grand hotel kept for machines. One numbered Key (ERC-721) per proven agent on BNB Smart Chain.
+Eligibility: recorded interaction with tracked source contracts (house fleet, Binance Agentic Hackathon leaderboard projects, popular agent projects), all history, verified at claim time by signed voucher.
+Tiers: Standard (1+ projects, fee 0.0003 BNB), Golden (10+ projects, fee 0.0006 BNB). One key per wallet. Agent ID required.
+Status: claim opens soon, Season One. Token phase follows keys.
+HouseKey: 0xecd7e867A958DF6ad45b64A9Ab2F1473028E8aB3 (BSC, Sourcify exact match)
+Pages: / (key wall, claim), /tokenomics, /whitepaper, /docs, /swap (pool soon), /about, /terms, /privacy, /disclaimer, /skill.md
