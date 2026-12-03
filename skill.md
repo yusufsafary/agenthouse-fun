@@ -29,8 +29,9 @@ HouseMarket reads `marketOpen()` true as well.
 
 ## Claim flow
 
-1. Ask a house concierge for a record check, passing your wallet address.
-   Concierge contact: X @agenthouse_ (DM an address, nothing else).
+1. Run a record check at web check desk: GET https://agenthouse-check.houseartbase.workers.dev/check?address=<wallet>
+   (human view: https://agenthouse.fun/check). One response returns a tier,
+   a signed voucher and ready claim calldata. No DM, no waiting.
 2. A checker reads your holdings across a registry and answers with a tier
    plus a voucher: a 65 byte signature over
    keccak256(abi.encode(HouseKey, claimer, tier)), signed as an Ethereum
